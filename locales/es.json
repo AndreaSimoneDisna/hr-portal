@@ -1,0 +1,66 @@
+{
+  "common": {
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "saveDraft": "Guardar borrador",
+    "submit": "Enviar",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "loading": "Cargando..."
+  },
+  "auth": {
+    "login": "Iniciar sesión",
+    "logout": "Cerrar sesión",
+    "email": "Email",
+    "password": "Contraseña",
+    "loginTitle": "Portal del Empleado"
+  },
+  "navigation": {
+    "dashboard": "Inicio",
+    "requests": "Mis solicitudes",
+    "newRequest": "Nueva solicitud",
+    "notifications": "Notificaciones",
+    "reports": "Canal interno de información",
+    "communications": "Comunicación interna",
+    "onboarding": "Onboarding",
+    "admin": "Administración"
+  },
+  "requests": {
+    "title": "Solicitudes",
+    "newRequest": "Nueva solicitud",
+    "sendRequest": "Enviar solicitud",
+    "typeLeave": "Permiso",
+    "typeMedical": "Visita médica",
+    "modeDays": "Permiso por días",
+    "modeHours": "Permiso por horas",
+    "status": {
+      "draft": "Borrador",
+      "submitted": "Enviado",
+      "pending_supervisor": "Pendiente de aprobación del supervisor",
+      "pending_hr": "Pendiente de aprobación de RRHH",
+      "approved": "Aprobado",
+      "rejected": "Rechazado",
+      "cancelled": "Cancelado",
+      "notified": "Notificado"
+    }
+  },
+  "reports": {
+    "newReport": "Nueva denuncia",
+    "trackReport": "Consultar denuncia",
+    "anonymous": "Anónima",
+    "identified": "Identificada",
+    "sendCommunication": "Enviar comunicación",
+    "checkCommunication": "Consultar comunicación",
+    "trackingCode": "Código de seguimiento",
+    "pin": "PIN"
+  },
+  "communications": {
+    "list": "Comunicaciones",
+    "detail": "Detalle",
+    "pinned": "Destacado"
+  },
+  "onboarding": {
+    "title": "Proceso de Onboarding",
+    "tasks": "Tareas pendientes"
+  }
+}

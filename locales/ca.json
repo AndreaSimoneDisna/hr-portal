@@ -1,0 +1,66 @@
+{
+  "common": {
+    "save": "Desar",
+    "cancel": "Cancel·lar",
+    "saveDraft": "Desar esborrany",
+    "submit": "Enviar",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "loading": "Carregant..."
+  },
+  "auth": {
+    "login": "Iniciar sessió",
+    "logout": "Tancar sessió",
+    "email": "Email",
+    "password": "Contrasenya",
+    "loginTitle": "Portal de l'Empleat"
+  },
+  "navigation": {
+    "dashboard": "Inici",
+    "requests": "Les meves sol·licituds",
+    "newRequest": "Nova sol·licitud",
+    "notifications": "Notificacions",
+    "reports": "Canal intern d’informació",
+    "communications": "Comunicació interna",
+    "onboarding": "Onboarding",
+    "admin": "Administració"
+  },
+  "requests": {
+    "title": "Sol·licituds",
+    "newRequest": "Nova sol·licitud",
+    "sendRequest": "Enviar sol·licitud",
+    "typeLeave": "Permís",
+    "typeMedical": "Visita mèdica",
+    "modeDays": "Permís per dies",
+    "modeHours": "Permís per hores",
+    "status": {
+      "draft": "Esborrany",
+      "submitted": "Enviat",
+      "pending_supervisor": "Pendent d’aprovació del supervisor",
+      "pending_hr": "Pendent d’aprovació de RRHH",
+      "approved": "Aprovat",
+      "rejected": "Rebutjat",
+      "cancelled": "Cancel·lat",
+      "notified": "Notificat"
+    }
+  },
+  "reports": {
+    "newReport": "Nova denúncia",
+    "trackReport": "Consultar denúncia",
+    "anonymous": "Anònima",
+    "identified": "Identificada",
+    "sendCommunication": "Enviar comunicació",
+    "checkCommunication": "Consultar comunicació",
+    "trackingCode": "Codi de seguiment",
+    "pin": "PIN"
+  },
+  "communications": {
+    "list": "Comunicacions",
+    "detail": "Detall",
+    "pinned": "Destacat"
+  },
+  "onboarding": {
+    "title": "Procés d'Onboarding",
+    "tasks": "Tasques pendents"
+  }
+}
